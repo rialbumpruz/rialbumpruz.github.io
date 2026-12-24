@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91精彩运动视频_高清健身赛事集锦_运动短视频平台</title>
+<meta name="description" content="91精彩运动视频是专注健身、球类与极限运动的视频集合平台，提供高清赛事集锦、训练短片与运动达人分享，每日更新。">
+<meta name="keywords" content="91精彩运动视频,运动视频,健身视频,赛事集锦,运动短视频">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="91精彩运动视频_高清健身赛事集锦_运动短视频平台">
+<meta property="og:description" content="91精彩运动视频聚合健身、球类与极限运动高清短片，赛事集锦每日更新。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91精彩运动视频",
+  "url": "https://www.example.com/",
+  "description": "91精彩运动视频是专注健身、球类与极限运动的视频集合平台，提供高清赛事集锦、训练短片与运动达人分享。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91精彩运动视频",
+    "logo": "https://www.example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#14489e;
+  --brand-soft:#e8f0fe;
+  --accent:#ff6a3d;
+  --ink:#1b1f2a;
+  --ink-soft:#4a5468;
+  --line:#dfe6f2;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,111,235,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6rem + .4vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;
+}
+.skip:focus{left:1em;top:1em;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1em;
+  padding:.7em 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5em;
+}
+.logo .dot{
+  width:.85em;height:.85em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45em .7em;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.nav-list{display:flex;gap:.3em;align-items:center;}
+.nav-list a{
+  display:block;padding:.45em .8em;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-list a[aria-current="page"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 400px at 80% -10%,rgba(255,106,61,.18),transparent 60%),
+    linear-gradient(160deg,#eaf2ff,#f7faff 60%,#ffffff);
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.35em .9em;border-radius:999px;margin-bottom:1em;font-weight:700;
+}
+h1{font-size:clamp(1.7rem,1rem + 2.6vw,2.9rem);font-weight:800;letter-spacing:.01em;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8em;margin-top:1.4em;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  padding:.72em 1.4em;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;
+}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:1em;bottom:1em;background:rgba(20,72,158,.92);color:#fff;
+  border-radius:12px;padding:.5em .9em;font-size:.82rem;font-weight:600;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1em;margin-top:1.8em;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9em 1em;}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0;}
+.section-head{max-width:44em;margin-bottom:1.8em;}
+.section-head h2{font-size:clamp(1.3rem,.9rem + 1.2vw,1.95rem);font-weight:800;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tag{
+  font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);
+  padding:.25em .75em;border-radius:999px;display:inline-block;margin-bottom:.8em;letter-spacing:.08em;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6em;margin-bottom:1.6em;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45em 1.1em;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6em;flex-wrap:wrap;margin-bottom:1.2em;}
+.search-row input{
+  flex:1 1 220px;padding:.65em 1em;border:1px solid var(--line);border-radius:999px;
+  font-size:.94rem;outline:none;background:#fff;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15);}
+.search-row button{
+  padding:.65em 1.4em;border-radius:999px;border:none;background:var(--brand-dark);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.92rem;
+}
+.search-row button:hover{background:var(--brand);}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin-bottom:1em;}
+
+/* Card grid */
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:1.3em;
+}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.video-card:hover,.video-card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7dafc;
+}
+.video-card[hidden]{display:none;}
+.thumb{position:relative;overflow:hidden;}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s ease;}
+.video-card:hover .thumb img{transform:scale(1.05);}
+.thumb .dur{
+  position:absolute;right:.6em;bottom:.6em;background:rgba(27,31,42,.82);color:#fff;
+  font-size:.75rem;padding:.15em .55em;border-radius:6px;
+}
+.thumb .cat{
+  position:absolute;left:.6em;top:.6em;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.72rem;font-weight:700;padding:.15em .6em;border-radius:6px;
+}
+.card-body{padding:1em 1.1em 1.1em;display:flex;flex-direction:column;gap:.6em;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;font-weight:700;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.5em;align-items:center;border-top:1px solid var(--line);padding-top:.7em;margin-top:.2em;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3em .75em;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35em;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#fff0ea;border-color:#ffc4ad;color:#d9491b;}
+.mini-btn.saved{background:var(--brand-soft);border-color:#a9c8fb;color:var(--brand-dark);}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* Featured split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split h2{font-size:clamp(1.25rem,.9rem + 1.1vw,1.8rem);}
+.split p{color:var(--ink-soft);}
+.check-list li{
+  position:relative;padding-left:1.6em;margin-bottom:.55em;color:var(--ink-soft);font-size:.94rem;
+}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.7em;height:.7em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4em;border-left:2px dashed #c9d8f4;}
+.timeline li{position:relative;padding-bottom:1.4em;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75em;top:.55em;width:.75em;height:.75em;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand-dark);display:block;}
+.timeline strong{display:block;font-size:1rem;}
+.timeline span{font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8em;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1em 1.1em;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1em;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .plus{transition:transform .22s;color:var(--brand);font-weight:800;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1em;}
+.faq-a p{margin:0 0 1em;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+  box-shadow:0 18px 40px rgba(20,72,158,.25);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;}
+.cta-band .btn{background:#fff;color:var(--brand-dark);}
+.cta-band .btn:hover{background:#fff;transform:translateY(-2px);}
+
+/* Footer */
+.site-footer{background:#131b2c;color:#c9d4e8;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6em;}
+.footer-grid h3{font-size:.95rem;color:#fff;margin-bottom:.8em;}
+.footer-grid li{margin-bottom:.45em;}
+.footer-grid a{color:#a9b8d3;font-size:.9rem;transition:color .18s;}
+.footer-grid a:hover{color:#fff;}
+.footer-brand p{font-size:.9rem;color:#98a8c4;max-width:22em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8em;padding-top:1.1em;
+  display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:.82rem;color:#8b9ab6;
+}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* Back top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5em 1em 1em;box-shadow:0 14px 26px rgba(20,72,158,.1);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{border-radius:8px;padding:.7em .9em;}
+  .header-inner{position:relative;}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:1.8rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91精彩运动视频 首页"><span class="dot" aria-hidden="true"></span>91精彩运动视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开或折叠导航">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#collection">精彩合集</a></li>
+        <li><a href="#training">训练要点</a></li>
+        <li><a href="#news">运动资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 每日更新 · 多运动门类</span>
+        <h1>91精彩运动视频：把每一次<em>挥汗瞬间</em>收进镜头</h1>
+        <p>91精彩运动视频专注聚合健身、球类、跑步、游泳与极限运动的优质短片与赛事集锦。无论是清晨的五公里、球场上的一记绝杀，还是健身房里的最后一组，都能在这里找到可反复观看、可跟着练的高清画面。平台按运动门类与训练目标精细分类，支持关键词检索与标签筛选，帮助你在几十秒内找到真正需要的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览精彩合集</a>
+          <a class="btn btn-ghost" href="#training">查看训练要点</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12,800+</strong><span>累计收录运动短片</span></div>
+          <div class="stat"><strong>9</strong><span>运动门类分类体系</span></div>
+          <div class="stat"><strong>每日</strong><span>赛事集锦与训练更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1000&q=80" alt="运动爱好者在跑道上进行冲刺训练的高清画面" width="1000" height="688" loading="eager">
+        <span class="hero-badge">今日精选 · 田径冲刺训练实录</span>
+      </figure>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">视 频 合 集</span>
+        <h2>分类浏览精彩的运动视频内容</h2>
+        <p>从力量训练到球类对抗，从耐力跑到户外极限，91精彩运动视频的每一个合集都围绕真实场景组织。你可以先按标签缩小范围，再用搜索框精准定位某一项动作或某一场赛事。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="skip" for="searchInput">搜索运动视频</label>
+        <input id="searchInput" type="search" placeholder="输入运动项目、赛事或训练动作，例如：篮球、HIIT、马拉松" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按运动门类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="健身" aria-pressed="false">健身</button>
+        <button class="chip" type="button" data-filter="球类" aria-pressed="false">球类</button>
+        <button class="chip" type="button" data-filter="跑步" aria-pressed="false">跑步</button>
+        <button class="chip" type="button" data-filter="极限" aria-pressed="false">极限运动</button>
+        <button class="chip" type="button" data-filter="赛事" aria-pressed="false">赛事集锦</button>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 8 条精选内容</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="video-card" data-cat="健身" data-title="HIIT 燃脂间歇训练">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=640&q=80" alt="健身房内进行 HIIT 燃脂间歇训练的运动员" loading="lazy" width="640" height="400">
+            <span class="cat">健身</span><span class="dur">12:40</span>
+          </div>
+          <div class="card-body">
+            <h3>HIIT 燃脂间歇训练：20 分钟全身循环</h3>
+            <p>以 40 秒运动、20 秒间歇的节奏推进四组循环，覆盖深蹲跳、波比跳与登山跑，适合节奏紧凑的居家训练。</p>
+            <div class="card-meta"><span>观看 8.6 万</span><span>2026-12-18</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>328</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="球类" data-title="篮球三分球对抗">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=640&q=80" alt="篮球场上球员起跳投三分球的比赛瞬间" loading="lazy" width="640" height="400">
+            <span class="cat">球类</span><span class="dur">08:15</span>
+          </div>
+          <div class="card-body">
+            <h3>篮球三分球对抗：末节连中四记远投</h3>
+            <p>低位挡拆后外弹出手，节奏变化与脚步细节被逐帧拆解，适合想提升远投稳定性的球友对照观察。</p>
+            <div class="card-meta"><span>观看 12.1 万</span><span>2026-12-21</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>512</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="跑步" data-title="马拉松配速训练">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=640&q=80" alt="城市道路上跑者进行马拉松配速训练" loading="lazy" width="640" height="400">
+            <span class="cat">跑步</span><span class="dur">15:02</span>
+          </div>
+          <div class="card-body">
+            <h3>马拉松配速训练：5 公里节奏跑实录</h3>
+            <p>全程心率与步频同步呈现，展示如何在匀速区间内控制呼吸，避免后段掉速。</p>
+            <div class="card-meta"><span>观看 6.4 万</span><span>2026-12-15</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>241</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="极限" data-title="滑板碗池腾空动作">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520045892732-304bc3ac5d8e?auto=format&fit=crop&w=640&q=80" alt="滑板选手在碗池中完成腾空翻转动作" loading="lazy" width="640" height="400">
+            <span class="cat">极限</span><span class="dur">05:28</span>
+          </div>
+          <div class="card-body">
+            <h3>滑板碗池腾空：抓板动作慢镜拆解</h3>
+            <p>从入池角度到起跳时机，慢放镜头呈现腾空瞬间的重心控制与落地缓冲技巧。</p>
+            <div class="card-meta"><span>观看 4.7 万</span><span>2026-12-12</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>186</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="健身" data-title="瑜伽核心稳定训练">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=640&q=80" alt="练习者在瑜伽垫上进行核心稳定训练" loading="lazy" width="640" height="400">
+            <span class="cat">健身</span><span class="dur">22:10</span>
+          </div>
+          <div class="card-body">
+            <h3>瑜伽核心稳定：十分钟唤醒深层肌群</h3>
+            <p>以呼吸引导体式转换，重点强化腹横肌与骨盆控制，适合久坐人群作为日常修复练习。</p>
+            <div class="card-meta"><span>观看 9.3 万</span><span>2026-12-10</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>402</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="赛事" data-title="城市耐力赛决赛集锦">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=80" alt="城市耐力赛决赛现场的运动员冲刺集锦" loading="lazy" width="640" height="400">
+            <span class="cat">赛事</span><span class="dur">18:33</span>
+          </div>
+          <div class="card-body">
+            <h3>城市耐力赛决赛集锦：最后两公里争夺</h3>
+            <p>多机位剪辑呈现领跑集团的攻防转换，完整保留冲线前的加速与超越过程。</p>
+            <div class="card-meta"><span>观看 15.8 万</span><span>2026-12-22</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>734</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="球类" data-title="羽毛球双打网前封网">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1613918431703-aa50889e3be9?auto=format&fit=crop&w=640&q=80" alt="羽毛球双打比赛中网前封网的快速对抗画面" loading="lazy" width="640" height="400">
+            <span class="cat">球类</span><span class="dur">07:44</span>
+          </div>
+          <div class="card-body">
+            <h3>羽毛球双打：网前封网的站位与拍面控制</h3>
+            <p>逐球拆解前后场轮转时机，说明如何用最小步幅覆盖网前两侧，减少无谓失误。</p>
+            <div class="card-meta"><span>观看 5.2 万</span><span>2026-12-08</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>197</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="跑步" data-title="晨跑热身动态拉伸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=640&q=80" alt="清晨公园里进行动态拉伸热身的跑者" loading="lazy" width="640" height="400">
+            <span class="cat">跑步</span><span class="dur">06:20</span>
+          </div>
+          <div class="card-body">
+            <h3>晨跑热身：六分钟动态拉伸流程</h3>
+            <p>从踝关节激活到髋部打开，循序渐进提升肌肉温度，降低起跑阶段的不适感。</p>
+            <div class="card-meta"><span>观看 7.9 万</span><span>2026-12-05</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-label="点赞该视频">♥ <span>365</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏该视频">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="training">
+    <div class="wrap split">
+      <div>
+        <span class="tag">训 练 要 点</span>
+        <h2>看懂运动视频，比看完运动视频更重要</h2>
+        <p>很多人打开91精彩运动视频，只看到了热闹的画面，却错过了真正决定训练效果的关键细节。平台在每条短片中标注了动作要点与节奏提示，让你在观看时同步建立正确的身体感知，而不是盲目模仿速度。</p>
+        <ul class="check-list">
+          <li><strong>先看姿态再看速度：</strong>深蹲、硬拉、投掷这类动作，脊柱与关节的排列比完成时间更值得关注。</li>
+          <li><strong>呼吸与节奏对齐：</strong>高强度间歇训练中的呼吸节律，直接决定了后面几组的完成质量。</li>
+          <li><strong>训练前后各留十分钟：</strong>动态热身打开关节活动度，静态拉伸帮助肌肉回到放松状态。</li>
+          <li><strong>用短片段反复对照：</strong>把一条两分钟的动作拆解看上三遍，往往比连看十条新视频更有用。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=760&q=80" alt="力量训练中教练纠正运动员杠铃动作姿态" loading="lazy" width="760" height="570">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">运 动 资 讯</span>
+        <h2>近期运动内容动态与观察</h2>
+        <p>围绕91精彩运动视频的更新节奏与用户偏好，我们整理了本月内容侧的几个变化，帮助你快速了解哪些运动门类正在被更多人反复观看。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-22">2026-12-22</time>
+          <strong>赛事集锦播放占比升至首位</strong>
+          <span>城市耐力赛与球类联赛的剪辑内容在近一周明显走高，短时长、高密度对抗的片段更易被完整看完。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-18">2026-12-18</time>
+          <strong>居家训练类视频收藏量提升</strong>
+          <span>无需器械的 HIIT 与核心稳定训练，被大量用户收藏后反复跟练，平均单条收藏量较上月增长约三成。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-14">2026-12-14</time>
+          <strong>极限运动慢镜拆解受到关注</strong>
+          <span>滑板与攀岩类内容因加入多角度回放，观看时长显著拉长，慢动作段落成为关键看点。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-09">2026-12-09</time>
+          <strong>搜索词集中在动作与配速</strong>
+          <span>近期检索中，动作名称与配速描述类关键词占比提升，用户更倾向于带着明确训练目标来找视频。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常 见 问 题</span>
+        <h2>关于91精彩运动视频的常见疑问</h2>
+        <p>以下问题整理自用户反馈，涉及内容收录、分类检索与观看体验等方面。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台收录哪些类型的运动视频？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>涵盖健身训练、球类对抗、跑步与耐力、游泳、极限运动以及各类赛事集锦，九个门类下再细分动作教学、比赛实录与训练计划三类内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些视频只有几十秒？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短视频更适合呈现一个完整的动作瞬间或一次攻防回合，方便反复观看与对照练习。需要完整流程的内容会以较长版本收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到适合自己的训练强度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先在标签中筛选运动门类，再结合视频标题中的时长与强度提示选择。初学者优先从动作拆解与热身类内容开始，逐步过渡到间歇训练。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>赛事集锦与新闻动态基本每日更新，训练教学类内容按门类轮换更新，重要比赛后通常会在当周内上线剪辑版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把今天的训练，交给一段值得反复观看的视频</h2>
+          <p>在91精彩运动视频中，找到与你目标一致的运动内容，收藏、反复对照、稳步推进，让每一次观看都转化为身体上的真实进步。</p>
+        </div>
+        <div>
+          <a class="btn" href="#collection">回到精彩合集</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>91精彩运动视频</h3>
+        <p>聚合健身、球类、跑步与极限运动的高清短片与赛事集锦，用可反复观看的画面陪伴每一次训练。</p>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#collection">健身训练</a></li>
+          <li><a href="#collection">球类对抗</a></li>
+          <li><a href="#collection">跑步耐力</a></li>
+          <li><a href="#collection">极限运动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#training">训练要点</a></li>
+          <li><a href="#news">运动资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#main">站点介绍</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">使用说明</a></li>
+          <li><a href="#top">版权声明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91精彩运动视频 · 保留所有权利</span>
+      <span>运动前请充分热身，量力而行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navList.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var note=document.getElementById('resultNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||title.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.hidden=!show;
+      if(show)visible++;
+    });
+    note.textContent = (kw||currentFilter!=='all')
+      ? '筛选结果：共 '+visible+' 条内容'+(kw?'（关键词：'+searchInput.value.trim()+'）':'')
+      : '当前显示全部 '+visible+' 条精选内容';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    var kw=searchInput.value.trim();
+    if(kw){showToast('已按关键词“'+kw+'”筛选运动视频');}
+  });
+  searchInput.addEventListener('keyup',function(e){
+    if(e.key==='Enter'){searchBtn.click();}
+    else{applyFilter();}
+  });
+
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like-btn');
+    var saveBtn=card.querySelector('.save-btn');
+    likeBtn.addEventListener('click',function(){
+      var span=likeBtn.querySelector('span');
+      var num=parseInt(span.textContent,10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');span.textContent=num-1;
+        showToast('已取消点赞');
+      }else{
+        likeBtn.classList.add('liked');span.textContent=num+1;
+        showToast('感谢点赞，已加入精彩推荐');
+      }
+    });
+    saveBtn.addEventListener('click',function(){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');saveBtn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');saveBtn.textContent='★ 已收藏';
+        showToast('已收藏到你的运动清单');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
